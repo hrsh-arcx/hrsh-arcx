@@ -201,19 +201,4 @@ Goal:
 
 </div>
 
----
 
-
-<div align="center">
-
-![snake gif](https://github.com/hrsh-arcx/hrsh-arcx/blob/output/github-contribution-grid-snake.svg)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:1a1b26,50:24283b,100:7aa2f7&section=footer"/>
-
-</div>
