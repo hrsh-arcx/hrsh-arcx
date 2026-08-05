@@ -80,7 +80,7 @@ Two-stage LLM pipeline that generates full websites, complete with a visual DOM 
 
 ### ✈️ Airline Reservation System
 
-4-service microservices platform in Node.js/Express with RabbitMQ, an isolated MySQL database per service, and ACID-compliant booking via row-level locking.
+4-service microservices platform in Node.js/Express with RabbitMQ, isolated MySQL databases per service, and ACID-compliant booking.
 
 <br>
 
