@@ -73,7 +73,7 @@ Two-stage LLM pipeline that generates full websites, complete with a visual DOM 
 <br>
 
 **Repository ↗**
-[webforge-ai](https://github.com/hrsh-arcx/webforge-ai)
+[webforge-ai](https://github.com/hrsh-arcx/ai-website-builder)
 
 </td>
 <td width="33%" valign="top">
